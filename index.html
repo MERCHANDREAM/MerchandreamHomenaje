@@ -1,4 +1,5 @@
-º<!DOCTYPE html>
+º
+<!DOCTYPE html>
 <html lang="es">
 
 <head>
@@ -1062,12 +1063,13 @@
       text-transform: uppercase;
       padding: 9px 18px;
       border-radius: 4px;
-      border: 1px solid rgba(232,200,74,.4);
+      border: 1px solid rgba(232, 200, 74, .4);
       cursor: pointer;
       transition: background .2s, border-color .2s, transform .2s;
     }
+
     .btn-ver-ejemplos:hover {
-      background: rgba(232,200,74,.1);
+      background: rgba(232, 200, 74, .1);
       border-color: var(--accent);
       transform: translateY(-1px);
     }
@@ -1079,6 +1081,7 @@
       gap: 40px;
       margin-top: 56px;
     }
+
     .gallery-block {
       background: var(--bg3);
       border: 1px solid var(--border);
@@ -1089,7 +1092,11 @@
       gap: 20px;
       transition: border-color .3s;
     }
-    .gallery-block:hover { border-color: rgba(232,200,74,.35); }
+
+    .gallery-block:hover {
+      border-color: rgba(232, 200, 74, .35);
+    }
+
     .gallery-block-label {
       font-family: var(--font-head);
       font-size: 1.8rem;
@@ -1098,16 +1105,19 @@
       display: block;
       margin-bottom: 6px;
     }
+
     .gallery-block-desc {
       font-size: .85rem;
       color: var(--muted);
       line-height: 1.55;
     }
+
     .gallery-preview-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;
     }
+
     .gallery-preview-item {
       aspect-ratio: 1 / 1;
       border-radius: 8px;
@@ -1117,24 +1127,41 @@
       cursor: pointer;
       background: var(--bg);
     }
+
     .gallery-preview-item img {
-      width: 100%; height: 100%;
+      width: 100%;
+      height: 100%;
       object-fit: cover;
       display: block;
-      transition: transform .5s cubic-bezier(.25,.8,.25,1);
+      transition: transform .5s cubic-bezier(.25, .8, .25, 1);
     }
-    .gallery-preview-item:hover img { transform: scale(1.07); }
+
+    .gallery-preview-item:hover img {
+      transform: scale(1.07);
+    }
+
     .gallery-preview-item .gallery-overlay {
-      position: absolute; inset: 0;
-      background: linear-gradient(to top, rgba(8,12,16,.85) 0%, transparent 55%);
-      opacity: 0; transition: opacity .35s;
-      display: flex; align-items: flex-end; padding: 12px;
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(8, 12, 16, .85) 0%, transparent 55%);
+      opacity: 0;
+      transition: opacity .35s;
+      display: flex;
+      align-items: flex-end;
+      padding: 12px;
     }
-    .gallery-preview-item:hover .gallery-overlay { opacity: 1; }
+
+    .gallery-preview-item:hover .gallery-overlay {
+      opacity: 1;
+    }
+
     .gallery-preview-item .gallery-overlay span {
       font-family: var(--font-head);
-      font-size: .85rem; letter-spacing: .08em; color: var(--accent);
+      font-size: .85rem;
+      letter-spacing: .08em;
+      color: var(--accent);
     }
+
     .btn-ver-fotos {
       display: inline-flex;
       align-items: center;
@@ -1153,55 +1180,89 @@
       cursor: pointer;
       transition: background .2s, transform .2s, box-shadow .2s;
     }
+
     .btn-ver-fotos:hover {
       background: #f5d85c;
       transform: translateY(-2px);
-      box-shadow: 0 6px 20px rgba(232,200,74,.3);
+      box-shadow: 0 6px 20px rgba(232, 200, 74, .3);
     }
+
     @media (max-width: 700px) {
-      .dual-gallery { grid-template-columns: 1fr; }
+      .dual-gallery {
+        grid-template-columns: 1fr;
+      }
     }
 
     /* ====== POPUP / MODAL ====== */
     .popup-overlay {
-      position: fixed; inset: 0;
-      background: rgba(0,0,0,.88);
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, .88);
       backdrop-filter: blur(8px);
       z-index: 2000;
-      display: flex; align-items: center; justify-content: center;
-      opacity: 0; pointer-events: none;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      pointer-events: none;
       transition: opacity .3s;
     }
-    .popup-overlay.open { opacity: 1; pointer-events: all; }
+
+    .popup-overlay.open {
+      opacity: 1;
+      pointer-events: all;
+    }
+
     .popup-box {
       background: var(--bg3);
       border: 1px solid var(--border);
       border-radius: 16px;
       width: min(92vw, 700px);
       max-height: 90vh;
-      display: flex; flex-direction: column;
+      display: flex;
+      flex-direction: column;
       overflow: hidden;
       transform: translateY(20px);
       transition: transform .35s;
     }
-    .popup-overlay.open .popup-box { transform: translateY(0); }
+
+    .popup-overlay.open .popup-box {
+      transform: translateY(0);
+    }
+
     .popup-header {
-      display: flex; align-items: center; justify-content: space-between;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
       padding: 20px 28px;
       border-bottom: 1px solid var(--border);
       flex-shrink: 0;
     }
+
     .popup-title {
       font-family: var(--font-head);
-      font-size: 1.5rem; letter-spacing: .06em; color: var(--accent);
+      font-size: 1.5rem;
+      letter-spacing: .06em;
+      color: var(--accent);
     }
+
     .popup-close {
-      background: none; border: none; cursor: pointer;
-      color: var(--muted); font-size: 1.6rem; line-height: 1;
-      padding: 4px 8px; border-radius: 6px;
+      background: none;
+      border: none;
+      cursor: pointer;
+      color: var(--muted);
+      font-size: 1.6rem;
+      line-height: 1;
+      padding: 4px 8px;
+      border-radius: 6px;
       transition: color .2s, background .2s;
     }
-    .popup-close:hover { color: var(--text); background: rgba(255,255,255,.06); }
+
+    .popup-close:hover {
+      color: var(--text);
+      background: rgba(255, 255, 255, .06);
+    }
+
     .popup-carousel {
       position: relative;
       flex: 1;
@@ -1209,44 +1270,83 @@
       background: #000;
       min-height: 320px;
     }
+
     .carousel-track {
       display: flex;
       height: 100%;
-      transition: transform .4s cubic-bezier(.25,.8,.25,1);
+      transition: transform .4s cubic-bezier(.25, .8, .25, 1);
     }
+
     .carousel-slide {
       min-width: 100%;
-      display: flex; align-items: center; justify-content: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
       padding: 24px;
     }
+
     .carousel-slide img {
-      max-width: 100%; max-height: 55vh;
+      max-width: 100%;
+      max-height: 55vh;
       object-fit: contain;
       border-radius: 8px;
     }
+
     .carousel-btn {
-      position: absolute; top: 50%; transform: translateY(-50%);
-      background: rgba(8,12,16,.7);
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background: rgba(8, 12, 16, .7);
       border: 1px solid var(--border);
-      color: var(--text); font-size: 1.3rem;
-      width: 44px; height: 44px; border-radius: 50%;
-      cursor: pointer; display: flex; align-items: center; justify-content: center;
+      color: var(--text);
+      font-size: 1.3rem;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
       transition: background .2s, border-color .2s;
       z-index: 10;
     }
-    .carousel-btn:hover { background: rgba(232,200,74,.15); border-color: var(--accent); }
-    .carousel-btn.prev { left: 12px; }
-    .carousel-btn.next { right: 12px; }
+
+    .carousel-btn:hover {
+      background: rgba(232, 200, 74, .15);
+      border-color: var(--accent);
+    }
+
+    .carousel-btn.prev {
+      left: 12px;
+    }
+
+    .carousel-btn.next {
+      right: 12px;
+    }
+
     .carousel-dots {
-      display: flex; justify-content: center; gap: 8px;
-      padding: 16px; flex-shrink: 0;
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      padding: 16px;
+      flex-shrink: 0;
     }
+
     .carousel-dot {
-      width: 8px; height: 8px; border-radius: 50%;
-      background: var(--muted); border: none; cursor: pointer;
-      transition: background .2s, transform .2s; padding: 0;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--muted);
+      border: none;
+      cursor: pointer;
+      transition: background .2s, transform .2s;
+      padding: 0;
     }
-    .carousel-dot.active { background: var(--accent); transform: scale(1.3); }
+
+    .carousel-dot.active {
+      background: var(--accent);
+      transform: scale(1.3);
+    }
   </style>
 </head>
 
@@ -1410,7 +1510,8 @@
           <span class="free-badge">Coste Cero para el Club</span>
           <h3>Patrocinio Inteligente</h3>
           <ul class="install-list">
-            <li>Merchandream localiza patrocinadores no competidores, con los actuales del club, que asumen el coste total del proyecto</li>
+            <li>Merchandream localiza patrocinadores no competidores, con los actuales del club, que asumen el coste
+              total del proyecto</li>
             <li>Cada figura incluye una peana publicitaria con visibilidad premium para el patrocinador</li>
             <li>El Club recibe <strong style="color:var(--text)">100 unidades Luckydoll de 12 cm gratuitas</strong> para
               su tienda oficial</li>
@@ -1450,10 +1551,15 @@
         <div class="benefit-item reveal reveal-delay-1">
           <span class="benefit-icon">&#127873;</span>
           <div class="benefit-title">100 Luckydolls Gratis</div>
-          <p class="benefit-desc">Por cada muñeco de tamaño real, Merchandream regalará al Club un paquete de 100 unidades Luckydoll de 12 cm, copia del tamaño real, para la tienda oficial, sin coste
+          <p class="benefit-desc">Por cada muñeco de tamaño real, Merchandream regalará al Club un paquete de 100
+            unidades Luckydoll de 12 cm, copia del tamaño real, para la tienda oficial, sin coste
             alguno.</p>
           <button class="btn-ver-ejemplos" onclick="openLuckyPopup()">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <rect x="3" y="3" width="18" height="18" rx="2" />
+              <circle cx="8.5" cy="8.5" r="1.5" />
+              <polyline points="21 15 16 10 5 21" />
+            </svg>
             Ver ejemplos
           </button>
         </div>
@@ -1503,7 +1609,11 @@
             </div>
           </div>
           <button class="btn-ver-fotos" onclick="openGalleryPopup('lucky')">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <rect x="3" y="3" width="18" height="18" rx="2" />
+              <circle cx="8.5" cy="8.5" r="1.5" />
+              <polyline points="21 15 16 10 5 21" />
+            </svg>
             Ver Fotos
           </button>
         </div>
@@ -1525,7 +1635,11 @@
             </div>
           </div>
           <button class="btn-ver-fotos" onclick="openGalleryPopup('real')">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <rect x="3" y="3" width="18" height="18" rx="2" />
+              <circle cx="8.5" cy="8.5" r="1.5" />
+              <polyline points="21 15 16 10 5 21" />
+            </svg>
             Ver Fotos
           </button>
         </div>
@@ -1565,7 +1679,7 @@
           </a>
         </div>
         <div class="contact-divider reveal"></div>
-        <p class="contact-tagline reveal">MERCHANDREAM &copy; 2025</p>
+        <p class="contact-tagline reveal">MERCHANDREAM &copy; 2026</p>
       </div>
     </div>
   </section>
@@ -1626,7 +1740,7 @@
 
     /* ====== CAROUSEL / POPUP LOGIC ====== */
     var carousels = {
-      lucky:   { index: 0, total: 2 },
+      lucky: { index: 0, total: 2 },
       gallery: { index: 0, total: 0 }
     };
 
@@ -1637,7 +1751,7 @@
         var d = document.createElement('button');
         d.className = 'carousel-dot' + (i === 0 ? ' active' : '');
         d.setAttribute('data-i', i);
-        (function(idx){ d.addEventListener('click', function(){ goToSlide(id, idx); }); })(i);
+        (function (idx) { d.addEventListener('click', function () { goToSlide(id, idx); }); })(i);
         container.appendChild(d);
       }
     }
@@ -1646,7 +1760,7 @@
       var c = carousels[id];
       document.getElementById(id + 'Track').style.transform = 'translateX(-' + (c.index * 100) + '%)';
       var dots = document.querySelectorAll('#' + id + 'Dots .carousel-dot');
-      dots.forEach(function(d, i){ d.classList.toggle('active', i === c.index); });
+      dots.forEach(function (d, i) { d.classList.toggle('active', i === c.index); });
     }
 
     function goToSlide(id, idx) {
@@ -1708,7 +1822,7 @@
       document.getElementById('galleryPopupTitle').textContent = data.title;
       var track = document.getElementById('galleryTrack');
       track.innerHTML = '';
-      data.images.forEach(function(img) {
+      data.images.forEach(function (img) {
         var slide = document.createElement('div');
         slide.className = 'carousel-slide';
         var image = document.createElement('img');
@@ -1731,20 +1845,20 @@
     }
 
     /* Close popups on overlay click */
-    document.getElementById('luckyPopup').addEventListener('click', function(e) {
+    document.getElementById('luckyPopup').addEventListener('click', function (e) {
       if (e.target === this) closeLuckyPopup();
     });
-    document.getElementById('galleryPopup').addEventListener('click', function(e) {
+    document.getElementById('galleryPopup').addEventListener('click', function (e) {
       if (e.target === this) closeGalleryPopup();
     });
 
     /* Close popups on Escape */
-    document.addEventListener('keydown', function(e) {
+    document.addEventListener('keydown', function (e) {
       if (e.key === 'Escape') { closeLuckyPopup(); closeGalleryPopup(); }
     });
 
     /* Keyboard arrow navigation */
-    document.addEventListener('keydown', function(e) {
+    document.addEventListener('keydown', function (e) {
       var lp = document.getElementById('luckyPopup');
       var gp = document.getElementById('galleryPopup');
       if (lp.classList.contains('open')) {
